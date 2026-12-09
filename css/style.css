@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+root:{
+    --color-principal: #ff3e3e;
+    --gradiente: linear-gradient(45deg, #ff3e3e, #7a0000);
+    --gold-color: #d4af37;
+    --background: #0f1115;
+    --bg-card: #2a2e37;
+}
